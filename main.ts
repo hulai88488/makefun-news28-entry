@@ -1,5 +1,6 @@
 // News image entry: validates entry.png and copies it to /output/entry.png.
-// The image itself is the entry; the program only delivers it.
+// The image itself is the entry; the program only delivers it. The gate reads
+// only /output/entry.png, so the copy must be byte-identical to the source.
 import fs from "node:fs";
 import path from "node:path";
 
